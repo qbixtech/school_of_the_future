@@ -96,6 +96,7 @@ body.lightbox-locked{overflow:hidden}
 .news-card-link img{transition:transform .45s ease}
 .news-card-link:hover img{transform:scale(1.045)}
 .news-card img.news-card-photo--faces{object-position:center 10%}
+.news-card img.news-card-photo--lower{object-position:center 70%}
 .news-card-more{display:inline-flex;align-items:center;gap:8px;margin-top:15px;color:var(--blue-deep);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
 .article{max-width:840px;margin:0 auto}
 .article-back{margin:0 0 24px}
