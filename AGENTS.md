@@ -51,7 +51,7 @@ js/clips.js, js/rocket-game.js, js/meteor-game.js
 pages/news.html, news-shagi.html, news-gefest.html, news-gefest-urok.html
 pages/histrory.html, photos.html, clips.html, games.html, achievements.html
 pages/games/rocket.html, pages/games/meteor.html
-pages/achievements/den-planety-2026.html, pages/achievements/posle-pobedy.html
+pages/achievements/posle-pobedy.html
 pages/students/student.html
 docs/    документы для педагога, на сайт не попадают
 assets/  логотипы и иконки
