@@ -217,7 +217,7 @@ const studentProfiles = {
 
 ### Достижения класса
 
-`pages/achievements.html` — достижения по месяцам и карточки историй. Отдельные страницы: `achievements/den-planety-2026.html` и `achievements/posle-pobedy.html`.
+`pages/achievements.html` — достижения по месяцам и карточки историй. Отдельная страница: `achievements/posle-pobedy.html`.
 
 ### История
 
